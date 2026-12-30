@@ -1,0 +1,7 @@
+title: US Daily Deals Hub
+description: >-
+  Curating daily tech finds, smart home gadgets, and top-rated lifestyle deals.
+  Join our live Telegram channel: https://t.me
+  | Disclosure: As an Amazon Associate I earn from qualifying purchases.
+theme: minima
+permalink: /deals/:year/:month/:day/:title/
