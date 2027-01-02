@@ -5,3 +5,4 @@ description: >-
   | Disclosure: As an Amazon Associate I earn from qualifying purchases.
 theme: minima
 permalink: /deals/:year/:month/:day/:title/
+future: true
